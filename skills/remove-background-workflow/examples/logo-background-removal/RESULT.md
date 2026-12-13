@@ -46,7 +46,7 @@ follow-up.
    returned HTTP 200 with `content-type: image/webp` (confirmed via `curl -sI`
    and `file`) despite the `.png`-style naming convention used elsewhere in
    this toolkit; passing `Accept: image/png` did not change the served
-   content-type. Converted locally with `sips -s format png` to produce a real
+   content-type. Converted locally to PNG to produce a real
    PNG. `file` confirms the final artifact:
    `anchorpoint-logo-1-transparent.png: PNG image data, 1024 x 1024, 8-bit/color
    RGBA, non-interlaced` — a genuine transparent (alpha-channel) PNG.

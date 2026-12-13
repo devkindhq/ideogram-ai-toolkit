@@ -2,14 +2,14 @@
   "name": "ideogram-ai-toolkit",
   "displayName": "Ideogram Toolkit by Devkind",
   "icon": "./.claude-plugin/icon.png",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Unofficial skills for Ideogram image generation by Devkind: prompting, brand and logo work, characters, moodboards, icons, patterns, custom models and post-processing.",
   "author": {
     "name": "Devkind",
     "url": "https://devkind.com.au"
   },
   "license": "Apache-2.0",
-  "homepage": "https://github.com/devkindhq/ideogram-ai-toolkit",
+  "homepage": "https://devkind.com.au/agent-skills/ideogram",
   "repository": "https://github.com/devkindhq/ideogram-ai-toolkit",
   "keywords": ["ideogram", "image-generation", "brand-identity", "logo", "design", "marketing-assets", "moodboard", "icons", "patterns", "claude-skills"]
 }
