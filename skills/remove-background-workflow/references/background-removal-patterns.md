@@ -72,7 +72,7 @@ The image itself is served as `image/webp` at the `image_urls`/`image_urls[n]`
 URL (`https://ideogram.ai/assets/image/balanced/response/<response_id>@2k`)
 regardless of the `.png` naming convention used elsewhere — passing an
 `Accept: image/png` header did not change this. To save a real PNG on disk,
-download the URL and convert it to PNG locally, rather than
+download the URL and convert locally (e.g. `sips -s format png`), rather than
 assuming the raw bytes are already PNG-encoded.
 
 ## Output-identifier shape — confirmed by a real run (2026-07-30)
