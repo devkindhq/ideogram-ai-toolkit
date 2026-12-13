@@ -1,8 +1,8 @@
 {
   "name": "ideogram-ai-toolkit",
-  "displayName": "Ideogram AI Toolkit",
-  "version": "1.0.1",
-  "description": "Skills for Ideogram image generation: prompting, brand and logo work, characters, moodboards, icons, patterns, custom models and post-processing.",
+  "displayName": "Ideogram Toolkit by Devkind",
+  "version": "1.0.2",
+  "description": "Unofficial skills for Ideogram image generation by Devkind: prompting, brand and logo work, characters, moodboards, icons, patterns, custom models and post-processing.",
   "author": {
     "name": "Devkind",
     "url": "https://devkind.com.au"
