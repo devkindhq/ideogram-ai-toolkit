@@ -17,12 +17,19 @@ https://ideogram.ai/assets/image/balanced/response/<response_id>@2k
 
 `list_images` took no `limit` argument in the observed run (it was rejected as an
 unexpected keyword) and returned roughly 69,000 characters, which overflows the tool
-output cap and spills to a tool-results file. Filter that file by `response_id`, keeping only
-the assets whose `response_id` matches the ones you need and reading their `url`, rather than
-reading it whole.
+output cap and spills to a tool-results file. Filter by `response_id` rather than reading
+it whole:
+
+```bash
+jq -r '.assets[] | select(.response_id=="A" or .response_id=="B") | "\(.response_id) \(.url)"' <tool-results-file>
+```
 
 **The file is WebP whatever you name it.** Save it with a `.webp` extension honestly, then
-convert it to PNG with the image tool available on the machine before viewing or handing it off.
+convert before viewing or handing off:
+
+```bash
+sips -s format png board.webp --out board.png
+```
 
 Skipping the conversion means the image cannot be viewed, which means the
 post-generation checklist cannot be run, which means the board gets written up on the

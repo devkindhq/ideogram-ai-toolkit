@@ -2,7 +2,7 @@
   "name": "ideogram-ai-toolkit",
   "displayName": "Ideogram Toolkit by Devkind",
   "icon": "./.claude-plugin/icon.png",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Unofficial skills for Ideogram image generation by Devkind: prompting, brand and logo work, characters, moodboards, icons, patterns, custom models and post-processing.",
   "author": {
     "name": "Devkind",

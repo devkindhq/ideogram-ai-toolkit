@@ -207,14 +207,36 @@ See [`examples/`](examples/README.md) for the full write-up of the root showcase
 
 ## Install
 
-This is a set of Claude Code [skills](https://docs.claude.com/en/docs/claude-code/skills). Requires the [Ideogram MCP](https://ideogram.ai/features/mcp/), connected to your own Ideogram account. Set it up by following Ideogram's guide on that page.
+This is a set of Claude Code [skills](https://docs.claude.com/en/docs/claude-code/skills). Requires the [Ideogram MCP](https://ideogram.ai/features/mcp/) to be connected (`claude mcp add ideogram --transport http https://mcp.ideogram.ai/mcp`).
 
-Install it as a Claude Code plugin (installs all 17 skills at once; needs Claude Code 2.1.275 or later):
+Each skill installs independently — swap `ideogram-prompt` below for any of the 17 skills under `skills/` as needed.
+
+**As a Claude Code plugin** (installs all 17 skills at once; needs Claude Code 2.1.275 or later):
 ```
 /plugin install ideogram-ai-toolkit --marketplace devkindhq/ideogram-ai-toolkit
 ```
 
-Read any skill's `SKILL.md` on GitHub before you install, if you want to see exactly what it asks Claude to do.
+**Via the [skills CLI](https://www.skills.sh)** (reads straight from this GitHub repo, no unreviewed single-URL installer):
+```bash
+npx skills add https://github.com/devkindhq/ideogram-ai-toolkit/tree/main/skills/ideogram-prompt
+# or, from a project root, target it explicitly:
+npx skills add devkindhq/ideogram-ai-toolkit -s ideogram-prompt
+```
+Add `-g` to install globally (available in every session) instead of just the current project.
+
+**Project-scoped, manual** (checked into a repo, shared with your team):
+```bash
+git clone https://github.com/devkindhq/ideogram-ai-toolkit.git /tmp/ideogram-ai-toolkit
+cp -r /tmp/ideogram-ai-toolkit/skills/ideogram-prompt <your-project>/.claude/skills/ideogram-prompt
+```
+
+**Personal, manual** (available in every session):
+```bash
+git clone https://github.com/devkindhq/ideogram-ai-toolkit.git ~/ideogram-ai-toolkit
+ln -s ~/ideogram-ai-toolkit/skills/ideogram-prompt ~/.claude/skills/ideogram-prompt
+```
+
+We deliberately don't ship a one-line `curl ... | skill.md` installer — pulling an unreviewed instruction file straight into `~/.claude/skills/` from a single URL is a real prompt-injection / supply-chain risk for an AI agent, and we'd rather you read the skill before trusting it. Clone it, read `SKILL.md`, then symlink or copy it in.
 
 ## Network access and data
 
